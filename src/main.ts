@@ -53,7 +53,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         running Shopify e-commerce operations from storefront setup to inventory sync and promotional campaigns.
       </p>
       <p>
-        I don't just write code — I ship products. I've launched 4+ live applications and manage two active
+        I don't just write code, I ship products. I've launched 4+ live applications and manage two active
         e-commerce stores, which means I understand both the engineering and the business side of every decision I make.
       </p>
       <div class="pill-row">
@@ -358,7 +358,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <h2>Education</h2>
       <div class="split">
         <article>
-          <h3>B.S. in Computer Engineering — Honors List</h3>
+          <h3>B.S. in Computer Engineering - Honors List</h3>
           <p>Lebanese International University</p>
           <p class="meta">Sep 2022 - Sep 2025</p>
         </article>
