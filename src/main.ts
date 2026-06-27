@@ -19,8 +19,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <section id="home" class="section hero reveal">
       <div class="hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow">Computer Engineering Graduate</p>
-          <h1>Full-Stack Engineer Building Reliable Digital Products</h1>
+          <p class="eyebrow">Computer Engineering Graduate · Honors List</p>
+          <h1>Full-Stack Software Engineer | AI Systems Developer | Shopify & E-Commerce Engineer</h1>
           <p class="lead">
             I build scalable web applications, API-driven systems, and responsive user experiences.
             My focus is shipping software that is clean, useful, and ready for real users.
@@ -31,10 +31,10 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <a class="btn btn-outline" href="#contact">Contact Me</a>
           </div>
           <ul class="quick-highlights">
-            <li>Full-stack web development</li>
-            <li>REST API design and backend systems</li>
-            <li>AI-powered chatbots and prompt engineering with RAG</li>
-            <li>Database design and integration</li>
+            <li>Full-stack web apps with React, TypeScript & Node.js</li>
+            <li>AI chatbots, RAG pipelines & NLP systems</li>
+            <li>Shopify e-commerce setup, ops & automation</li>
+            <li>REST API design, PostgreSQL & Supabase integration</li>
           </ul>
         </div>
 
@@ -47,13 +47,14 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <section id="about" class="section reveal">
       <h2>About Me</h2>
       <p>
-        I am a Computer Engineering graduate specializing in full-stack development (React, TypeScript, Node.js, PostgreSQL) 
-        and AI-powered systems. I build scalable applications, intelligent chatbots with RAG integration, and secure APIs 
-        using advanced prompt engineering for production-grade conversational AI and automated customer support.
+        Full-Stack Software Engineer with a Computer Engineering degree and 12 months of hands-on production
+        experience. I specialize in three areas: building full-stack web applications (React, TypeScript, Node.js,
+        PostgreSQL), developing AI-powered systems including RAG pipelines, NLP chatbots, and Telegram bots, and
+        running Shopify e-commerce operations from storefront setup to inventory sync and promotional campaigns.
       </p>
       <p>
-        Beyond software, I am the founder of Flex Fits, a footwear brand where I manage sourcing,
-        online sales, digital marketing, and customer operations.
+        I don't just write code — I ship products. I've launched 4+ live applications and manage two active
+        e-commerce stores, which means I understand both the engineering and the business side of every decision I make.
       </p>
       <div class="pill-row">
         <span>Software Architecture</span>
@@ -77,6 +78,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Product catalog and filtering features</li>
             <li>Responsive layout for desktop and mobile</li>
             <li>Minimal and clear storefront UI</li>
+            <li>Reduced manual order processing time by 80% through automation</li>
           </ul>
           <p class="tech">HTML, CSS, JavaScript</p>
           <div class="links">
@@ -136,6 +138,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Natural-language customer interaction</li>
             <li>Product recommendation logic</li>
             <li>Automated support for repetitive questions</li>
+            <li>Achieved sub-second RAG query response times in production</li>
+            <li>Handles 100% of customer product discovery, cart, and checkout interactions</li>
           </ul>
           <p class="tech">Python, AI APIs, Prompt Engineering, Data Processing</p>
           <div class="links">
@@ -188,6 +192,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>React + TypeScript frontend with responsive UI</li>
             <li>Node.js and Express REST API with JWT authentication</li>
             <li>PostgreSQL and Supabase integration for data management</li>
+            <li>Processed 1,000+ transactions in initial testing with zero data integrity errors</li>
+            <li>Page load time under 1.5 seconds via PWA optimization</li>
           </ul>
           <p class="tech">React, TypeScript, Node.js, Express, PostgreSQL, Supabase, Tailwind CSS</p>
           <div class="links">
@@ -233,6 +239,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Multi-role dashboards with secure authentication</li>
             <li>Real-time notifications and subscription workflows</li>
             <li>Performance optimized for fast response times</li>
+            <li>Sub-2s API response times; 95% user satisfaction score in UAT</li>
+            <li>Projected platform ROI of 89.7% based on operational cost modelling</li>
           </ul>
           <p class="tech">React, Node.js, Express, PostgreSQL, Tailwind CSS, REST APIs</p>
           <div class="links">
@@ -287,7 +295,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         </div>
         <div>
           <h3>Backend</h3>
-          <p>Node.js, Express.js, REST APIs, JWT, bcrypt, MVC Architecture, E-commerce Workflow, Order Management, Admin Dashboard, Stock Reservation (FCFS), Automated Inventory Sync, Financial Metrics, Analytics, Error Handling, Reliability Engineering, Event-Driven Email Notification</p>
+          <p>Node.js, Express.js, REST APIs, JWT Authentication, bcrypt, MVC Architecture, E-commerce Workflow, Order Management, Admin Dashboard, Stock Reservation (FCFS), Automated Inventory Sync, Event-Driven Email Notifications, Financial Metrics, Analytics, Error Handling, Reliability Engineering</p>
         </div>
         <div>
           <h3>Databases</h3>
@@ -295,13 +303,17 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         </div>
         <div>
           <h3>Tools</h3>
-          <p>Git, GitHub, VS Code, Vite, Vercel, CI/CD, Environment Configuration, Production Build & Deployment, Codebase Cleanup, Refactoring, Documentation</p>
+          <p>Git, GitHub, VS Code, Vite, Vercel, CI/CD, PWA, Recharts, Environment Configuration, Production Build & Deployment, Codebase Cleanup, Refactoring, Documentation</p>
         </div>
         <div>
           <h3>Python & AI</h3>
-          <p>Modular Python, NLP (intent detection, entity extraction, RAG), API Integration (Telegram, Supabase), Conversation Flow, Automated Testing (Pytest), Secure Credential Handling, CLI & Chatbot Development</p>
+          <p>Modular Python, NLP (intent detection, entity extraction, RAG), Intent Detection, Entity Extraction, API Integration (Telegram, Supabase), Telegram Bot API, Supabase REST API Integration, Conversation Flow, Automated Testing (Pytest), Secure Credential Handling, CLI & Chatbot Development</p>
         </div>
-        <div class="soft-skills-full">
+        <div>
+          <h3>E-Commerce & Shopify</h3>
+          <p>Shopify, Storefront UI/UX, Product Catalog Management, Competitor Pricing Analysis, Promotional Campaigns, Inventory Sync, Social Media Operations (Instagram, Facebook, TikTok)</p>
+        </div>
+        <div>
           <h3>Soft Skills</h3>
           <p>Problem Solving, Team Collaboration, Leadership, Technical Communication, Debugging, Troubleshooting</p>
         </div>
@@ -312,14 +324,22 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <h2>Experience</h2>
       <div class="timeline">
         <article>
-          <h3>FlexFits Owner</h3>
-          <p class="meta">December 2024 - Present</p>
-          <p>Lead both technical and business operations by managing the FlexFits e-commerce platform, improving the website and AI chatbot, and handling customer communication and order workflows end to end.</p>
+          <h3>Shopify Website Manager & E-Commerce Operations Assistant - ParaMarche</h3>
+          <p class="meta">January 2026 - Present</p>
+          <ul>
+            <li>Built and launched a Shopify-based para-pharmacy e-commerce store from scratch, managing 3,000+ products, responsive storefront setup, and UI/UX optimization.</li>
+            <li>Ran competitor pricing analysis and supplier sourcing to maintain market-competitive pricing; executed promotional campaigns including up to 50% discounts and BOGO bundles.</li>
+            <li>Coordinated Shopify ↔ pharmacy system stock synchronization, processed online orders, and managed social media operations across Instagram, Facebook, and TikTok.</li>
+          </ul>
         </article>
         <article>
-          <h3>Supervisor - Stories Coffee Shop</h3>
-          <p class="meta">Nov 2024 - Jan 2026</p>
-          <p>Managed operations and customer service while serving 100+ beverages per day and training new staff.</p>
+          <h3>Co-Founder & Full-Stack Developer - Flex Fits (Online Shop)</h3>
+          <p class="meta">December 2024 - Present</p>
+          <ul>
+            <li>Launched a full-stack e-commerce SPA (React, TypeScript, Supabase, Vite, Node.js, Vercel) from concept to live store, featuring secure stock reservation, admin dashboard, and automated email workflows.</li>
+            <li>Architected cloud PostgreSQL schema on Supabase with full CI/CD pipeline via Vercel.</li>
+            <li>Reduced manual order processing time by 80% through serverless automation and real-time inventory sync.</li>
+          </ul>
         </article>
         <article>
           <h3>Team Leader Cashier - Arnaoun Village</h3>
@@ -338,7 +358,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <h2>Education</h2>
       <div class="split">
         <article>
-          <h3>B.S. in Computer Engineering</h3>
+          <h3>B.S. in Computer Engineering — Honors List</h3>
           <p>Lebanese International University</p>
           <p class="meta">Sep 2022 - Sep 2025</p>
         </article>
