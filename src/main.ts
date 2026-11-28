@@ -27,7 +27,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           </p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="#projects">View Projects</a>
-            <a class="btn btn-outline" href="./AdamKanaan_CV_Engineering.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+            <a class="btn btn-outline" href="./Adam_Kanaan_CV_Engineering.pdf" target="_blank" rel="noreferrer">Download Resume</a>
             <a class="btn btn-outline" href="#contact">Contact Me</a>
           </div>
           <ul class="quick-highlights">
@@ -141,7 +141,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Product recommendation logic</li>
             <li>Automated support for repetitive questions</li>
             <li>Achieved sub-second RAG query response times in production</li>
-            <li>Handles 100% of customer product discovery, cart, and checkout interactions</li>
           </ul>
           <p class="tech">Python, AI APIs, Prompt Engineering, Data Processing</p>
           <div class="links">
@@ -234,7 +233,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         <article class="card-item">
           <div class="card-head">
             <h3>Smart Farm System</h3>
-            <span class="status">Live Project</span>
           </div>
           <p>Full-stack agricultural platform connecting farmers, customers, delivery, and admins.</p>
           <ul>
@@ -242,7 +240,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Real-time notifications and subscription workflows</li>
             <li>Performance optimized for fast response times</li>
             <li>Sub-2s API response times; 95% user satisfaction score in UAT</li>
-            <li>Projected platform ROI of 89.7% based on operational cost modelling</li>
           </ul>
           <p class="tech">React, Node.js, Express, PostgreSQL, Tailwind CSS, REST APIs</p>
           <div class="links">
