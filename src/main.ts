@@ -20,20 +20,21 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <div class="hero-layout">
         <div class="hero-copy">
           <p class="eyebrow">Computer Engineering Graduate · Honors List</p>
-          <h1>Full-Stack Software Engineer | AI Systems Developer | Shopify & E-Commerce Engineer</h1>
+          <h1>Full-Stack Software Engineer | AI Systems Developer | Embedded Systems & E-Commerce Engineer</h1>
           <p class="lead">
             I build scalable web applications, API-driven systems, and responsive user experiences.
             My focus is shipping software that is clean, useful, and ready for real users.
           </p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="#projects">View Projects</a>
-            <a class="btn btn-outline" href="./AdamKanaan_CV_Engineering.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+            <a class="btn btn-outline" href="./Adam_Kanaan_CV_Engineering.pdf" target="_blank" rel="noreferrer">Download Resume</a>
             <a class="btn btn-outline" href="#contact">Contact Me</a>
           </div>
           <ul class="quick-highlights">
             <li>Full-stack web apps with React, TypeScript & Node.js</li>
             <li>AI chatbots, RAG pipelines & NLP systems</li>
             <li>Shopify e-commerce setup, ops & automation</li>
+            <li>Embedded systems: STM32, KiCad & satellite power electronics</li>
             <li>REST API design, PostgreSQL & Supabase integration</li>
           </ul>
         </div>
@@ -47,13 +48,14 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <section id="about" class="section reveal">
       <h2>About Me</h2>
       <p>
-        Full-Stack Software Engineer with a Computer Engineering degree and 12 months of hands-on production
-        experience. I specialize in three areas: building full-stack web applications (React, TypeScript, Node.js,
-        PostgreSQL), developing AI-powered systems including RAG pipelines, NLP chatbots, and Telegram bots, and
-        running Shopify e-commerce operations from storefront setup to inventory sync and promotional campaigns.
+        Full-Stack Software Engineer with a Computer Engineering degree and 2 years of hands-on production
+        experience. I specialize in four areas: building full-stack web applications (React, TypeScript, Node.js,
+        PostgreSQL), developing AI-powered systems including RAG pipelines, NLP chatbots, and Telegram bots,
+        running Shopify e-commerce operations from storefront setup to inventory sync and promotional campaigns,
+        and embedded systems work on a CubeSat satellite power management unit (STM32, KiCad).
       </p>
       <p>
-        I don't just write code, I ship products. I've launched 4+ live applications and manage two active
+        I don't just write code, I ship products. I've launched 4+ live applications and built and managed
         e-commerce stores, which means I understand both the engineering and the business side of every decision I make.
       </p>
       <div class="pill-row">
@@ -80,7 +82,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Minimal and clear storefront UI</li>
             <li>Reduced manual order processing time by 80% through automation</li>
           </ul>
-          <p class="tech">HTML, CSS, JavaScript</p>
+          <p class="tech">React, TypeScript, Supabase, Vite, Node.js, Vercel</p>
           <div class="links">
             <a href="https://github.com/EngAkanaan/flexfits_website.git" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://flexfitsstore.vercel.app/" target="_blank" rel="noreferrer">Live Website</a>
@@ -139,7 +141,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Product recommendation logic</li>
             <li>Automated support for repetitive questions</li>
             <li>Achieved sub-second RAG query response times in production</li>
-            <li>Handles 100% of customer product discovery, cart, and checkout interactions</li>
           </ul>
           <p class="tech">Python, AI APIs, Prompt Engineering, Data Processing</p>
           <div class="links">
@@ -232,7 +233,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         <article class="card-item">
           <div class="card-head">
             <h3>Smart Farm System</h3>
-            <span class="status">Live Project</span>
           </div>
           <p>Full-stack agricultural platform connecting farmers, customers, delivery, and admins.</p>
           <ul>
@@ -240,7 +240,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <li>Real-time notifications and subscription workflows</li>
             <li>Performance optimized for fast response times</li>
             <li>Sub-2s API response times; 95% user satisfaction score in UAT</li>
-            <li>Projected platform ROI of 89.7% based on operational cost modelling</li>
           </ul>
           <p class="tech">React, Node.js, Express, PostgreSQL, Tailwind CSS, REST APIs</p>
           <div class="links">
@@ -310,6 +309,10 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           <p>Modular Python, NLP (intent detection, entity extraction, RAG), Intent Detection, Entity Extraction, API Integration (Telegram, Supabase), Telegram Bot API, Supabase REST API Integration, Conversation Flow, Automated Testing (Pytest), Secure Credential Handling, CLI & Chatbot Development</p>
         </div>
         <div>
+          <h3>Embedded Systems & Hardware</h3>
+          <p>STM32, Microcontrollers, Embedded Firmware, KiCad, Schematic & PCB Design, Power Management, Solar Power Systems, Hardware & Firmware Review</p>
+        </div>
+        <div>
           <h3>E-Commerce & Shopify</h3>
           <p>Shopify, Storefront UI/UX, Product Catalog Management, Competitor Pricing Analysis, Promotional Campaigns, Inventory Sync, Social Media Operations (Instagram, Facebook, TikTok)</p>
         </div>
@@ -324,8 +327,18 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <h2>Experience</h2>
       <div class="timeline">
         <article>
+          <h3>Satellite Embedded Systems Engineering Intern - AECENAR (AS-COMSAT Satellite Program)</h3>
+          <p class="meta">May 2026 - Present</p>
+          <ul>
+            <li>Work on hardware and software for the AS-COMSAT_1 CubeSat on-board Power Management Unit (PMU), a solar-powered, STM32-controlled board that charges the battery, supplies 5 V and 12 V rails, and reports power telemetry to the on-board computer.</li>
+            <li>Produced an 18-page technical guide to the PMU from project reports and schematics using AI-assisted analysis, covering the power path, sensing, protection, and telemetry link to the ground station.</li>
+            <li>Reviewed the schematic against firmware logic and project documentation, identifying 13 design discrepancies and risks for the team to resolve.</li>
+            <li>Set up the development environment: KiCad for schematic and PCB design, and an STM32 toolchain.</li>
+          </ul>
+        </article>
+        <article>
           <h3>Shopify Website Manager & E-Commerce Operations Assistant - ParaMarche</h3>
-          <p class="meta">January 2026 - Present</p>
+          <p class="meta">January 2026 - October 2026</p>
           <ul>
             <li>Built and launched a Shopify-based para-pharmacy e-commerce store from scratch, managing 3,000+ products, responsive storefront setup, and UI/UX optimization.</li>
             <li>Ran competitor pricing analysis and supplier sourcing to maintain market-competitive pricing; executed promotional campaigns including up to 50% discounts and BOGO bundles.</li>
@@ -343,7 +356,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         </article>
         <article>
           <h3>Team Leader Cashier - Arnaoun Village</h3>
-          <p class="meta">Seasonal</p>
+          <p class="meta">Seasonal, Sep 2022 - Oct 2026</p>
           <p>Handled high-volume financial transactions and maintained accuracy during peak periods.</p>
         </article>
         <article>
@@ -357,6 +370,11 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <section id="education" class="section reveal">
       <h2>Education</h2>
       <div class="split">
+        <article>
+          <h3>M.S. in Computer Engineering (MCCE)</h3>
+          <p>Lebanese International University, Tripoli Campus</p>
+          <p class="meta">Sep 2026 - Present</p>
+        </article>
         <article>
           <h3>B.S. in Computer Engineering - Honors List</h3>
           <p>Lebanese International University</p>
@@ -403,7 +421,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   </main>
 
   <footer class="section footer">
-    <p>Batroun, Lebanon | +961 81 851 620</p>
+    <p>Batroun, Lebanon | +961 81 851 620 | ajkanaan004@gmail.com</p>
     <p>Copyright ${year} Adam Kanaan. All rights reserved.</p>
   </footer>
 `
